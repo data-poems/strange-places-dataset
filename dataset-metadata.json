@@ -1,9 +1,13 @@
 {
-  "title": "Strange Places v5.2",
+  "title": "Strange Places v6.0",
   "id": "lucassteuber/strange-places-mysterious-phenomena",
-  "licenses": [{"name": "CC-BY-4.0"}],
-  "subtitle": "354K georeferenced phenomena: UFOs, bigfoot, meteorites, earthquakes, caves",
-  "description": "354,770 georeferenced mysterious phenomena from NASA, NOAA, USGS, BFRO, NUFORC, OpenStreetMap, the Megalithic Portal, and the Shadowlands Haunted Places Index. Every record comes from authoritative databases -- no synthetic data.\n\nIncludes UFO sightings, bigfoot reports, meteorite landings, caves, megaliths, earthquakes, volcanoes, tornadoes, storms, shipwrecks, thermal springs, ghost towns, haunted places, and fireballs.\n\nAll real coordinates from government and authoritative sources. Global coverage.",
+  "licenses": [
+    {
+      "name": "ODbL-1.0"
+    }
+  ],
+  "subtitle": "330K georeferenced places: caves, burial mounds, tornadoes, UFOs, meteorites",
+  "description": "330,386 georeferenced places and events from OpenStreetMap, NASA, NOAA and USGS, with dates and locations of UFO, bigfoot and haunted-place reports. Every record comes from a named public source.\n\nIncludes caves, burial mounds, megaliths, hill forts, rock carvings, rune stones, ghost towns, shipwrecks, hot springs, tornadoes, storms, earthquakes, volcanoes, meteorite landings, fireballs, UFO sightings, bigfoot reports and haunted places.\n\nReleased under the Open Database License 1.0. Nine categories are © OpenStreetMap contributors.",
   "keywords": [],
   "isPrivate": false
 }

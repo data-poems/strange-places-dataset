@@ -1,5 +1,5 @@
 ---
-license: cc-by-4.0
+license: odbl
 task_categories:
   - feature-extraction
 language:
@@ -12,20 +12,20 @@ tags:
   - geospatial
   - phenomena
   - mapping
-pretty_name: Strange Places v5.2
+pretty_name: Strange Places v6.0
 size_categories:
   - 100K<n<1M
 ---
 
-# Strange Places v5.2
+# Strange Places v6.0
 
-354K georeferenced phenomena: UFOs, bigfoot, meteorites, earthquakes, caves
+330K georeferenced places and events: caves, burial mounds, tornadoes, UFO reports, meteorites
 
-354,770 georeferenced mysterious phenomena from NASA, NOAA, USGS, BFRO, NUFORC, OpenStreetMap, the Megalithic Portal, and the Shadowlands Haunted Places Index. Every record comes from authoritative databases -- no synthetic data.
+330,386 georeferenced places and events from OpenStreetMap, NASA, NOAA and USGS, with dates and locations of UFO, bigfoot and haunted-place reports. Every record comes from a named public source.
 
-Includes UFO sightings, bigfoot reports, meteorite landings, caves, megaliths, earthquakes, volcanoes, tornadoes, storms, shipwrecks, thermal springs, ghost towns, haunted places, and fireballs.
+Includes caves, burial mounds, megaliths, hill forts, rock carvings, rune stones, ghost towns, shipwrecks, hot springs, tornadoes, storms, earthquakes, volcanoes, meteorite landings, fireballs, UFO sightings, bigfoot reports and haunted places.
 
-All real coordinates from government and authoritative sources. Global coverage.
+Released under the Open Database License 1.0. Nine categories are © OpenStreetMap contributors.
 
 ## Dataset Structure
 
@@ -41,7 +41,7 @@ dataset = load_dataset("lukeslp/strange-places-mysterious-phenomena")
 
 # Or load from local files
 import json
-with open('data.json') as f:
+with open('strange_places_v6.0.json') as f:
     data = json.load(f)
 ```
 
@@ -49,7 +49,7 @@ with open('data.json') as f:
 
 ```bibtex
 @dataset{strange_places_mysterious_phenomena_2026,
-  title = {Strange Places v5.2},
+  title = {Strange Places v6.0},
   author = {Steuber, Luke},
   year = {2026},
   url = {https://huggingface.co/datasets/lukeslp/strange-places-mysterious-phenomena}

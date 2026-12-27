@@ -1,0 +1,108 @@
+{
+  "version": "6.0",
+  "records": 330386,
+  "categories": {
+    "noaa_tornadoes": {
+      "records": 71346,
+      "named": 71346
+    },
+    "osm_caves": {
+      "records": 70242,
+      "named": 50280
+    },
+    "ufo_sightings": {
+      "records": 60107,
+      "named": 60107
+    },
+    "nasa_meteorites": {
+      "records": 32186,
+      "named": 32186
+    },
+    "osm_ghost_towns": {
+      "records": 18154,
+      "named": 15877
+    },
+    "osm_megaliths": {
+      "records": 15618,
+      "named": 10938
+    },
+    "noaa_storm_events": {
+      "records": 14731,
+      "named": 14731
+    },
+    "osm_burial_mounds": {
+      "records": 14608,
+      "named": 14608
+    },
+    "haunted_places": {
+      "records": 9050,
+      "named": 9050
+    },
+    "osm_hot_springs": {
+      "records": 4999,
+      "named": 3311
+    },
+    "osm_hill_forts": {
+      "records": 4574,
+      "named": 3575
+    },
+    "bigfoot_sightings": {
+      "records": 3797,
+      "named": 3797
+    },
+    "usgs_earthquakes": {
+      "records": 3741,
+      "named": 3741
+    },
+    "osm_shipwrecks": {
+      "records": 3653,
+      "named": 1469
+    },
+    "osm_petroglyphs": {
+      "records": 2051,
+      "named": 1535
+    },
+    "nasa_fireballs": {
+      "records": 863,
+      "named": 863
+    },
+    "osm_rune_stones": {
+      "records": 496,
+      "named": 343
+    },
+    "usgs_volcanoes": {
+      "records": 170,
+      "named": 170
+    }
+  },
+  "largest_category_share": 0.216,
+  "v52_sha256": "e310b79649415d3e37f4d32e641a0e90a4f9e9597892108697e8bbb8f0a13627",
+  "v52_records": 354770,
+  "changes": {
+    "nasa_meteorites mass restored": 32050,
+    "nasa_meteorites descriptions repaired": 32186,
+    "ufo_sightings summaries removed": 60632,
+    "usgs_earthquakes dates repaired": 3742,
+    "nasa_fireballs descriptions repaired": 286,
+    "megalithic_portal rows removed": 60028,
+    "bigfoot_sightings titles removed": 3797,
+    "haunted_places descriptions replaced": 9717,
+    "repeated rows removed: ufo_sightings": 525,
+    "repeated rows removed: usgs_earthquakes": 1,
+    "repeated rows removed: noaa_tornadoes": 467,
+    "repeated rows removed: osm_hot_springs": 4,
+    "repeated rows removed: noaa_storm_events": 39,
+    "repeated rows removed: haunted_places": 667,
+    "unnamed burial mounds left out": 92068
+  },
+  "osm_layers_fetched": {
+    "osm_megaliths": "2026-12-27T04:30:11Z",
+    "osm_burial_mounds": "2026-12-27T04:30:11Z",
+    "osm_hill_forts": "2026-12-27T04:30:11Z",
+    "osm_petroglyphs": "2026-12-27T04:31:18Z",
+    "osm_rune_stones": "2026-12-27T04:30:11Z"
+  },
+  "new_osm_rows": 37347,
+  "new_osm_rows_with_country": 37264,
+  "usgs_volcanoes": 170
+}
