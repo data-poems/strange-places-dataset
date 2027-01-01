@@ -81,7 +81,7 @@ Part of the [Data Trove](https://dr.eamer.dev/datavis/data_trove/) collection at
 I built several interactive visualizations using this data:
 
 - [**Keep Looking**](https://dr.eamer.dev/datavis/poems/keep-looking/) -- a visual poem about UFO sightings and wonder
-- [**Strange Places Explorer**](https://dr.eamer.dev/datavis/interactive/strange-places/) -- interactive map of all phenomena
+- [**Strange Places Explorer**](https://dr.eamer.dev/datavis/interactive/strange-places/) -- interactive United States map that draws on some of the same sources
 - [**Big Foot**](https://dr.eamer.dev/datavis/poems/bigfoot/big-foot.html) -- BFRO sighting patterns
 
 ## Record Format

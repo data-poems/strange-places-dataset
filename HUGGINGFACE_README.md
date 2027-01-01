@@ -125,6 +125,6 @@ The database is released under the [Open Database License 1.0](https://opendatac
 
 - [Source and build script](https://github.com/data-poems/strange-places-dataset)
 - [Kaggle copy](https://www.kaggle.com/datasets/lucassteuber/strange-places-mysterious-phenomena)
-- [Strange Places Explorer](https://datapoems.io/datavis/interactive/strange-places/), an interactive map built from an earlier version
+- [Strange Places Explorer](https://datapoems.io/datavis/interactive/strange-places/), an interactive United States map that draws on some of the same sources
 
 By [Luke Steuber](https://lukesteuber.com)
