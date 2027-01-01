@@ -24,30 +24,18 @@ tags:
 pretty_name: Strange Places v6.0 - Real-World Mysterious Phenomena
 size_categories:
   - 100K<n<1M
-dataset_info:
-  features:
-    - name: category
-      dtype: string
-    - name: latitude
-      dtype: float64
-    - name: longitude
-      dtype: float64
-    - name: name
-      dtype: string
-    - name: description
-      dtype: string
-    - name: date
-      dtype: string
-  splits:
-    - name: train
-      num_examples: 330386
+configs:
+  - config_name: default
+    data_files:
+      - split: train
+        path: strange_places_v6.0.json
 ---
 
 # Strange Places v6.0
 
 [![License: ODbL 1.0](https://img.shields.io/badge/License-ODbL%201.0-lightgrey.svg)](LICENSE.md)
-[![Records](https://img.shields.io/badge/Records-330%2C386-brightgreen)](https://github.com/lukeslp/strange-places-dataset)
-[![Categories](https://img.shields.io/badge/Categories-18-blue)](https://github.com/lukeslp/strange-places-dataset)
+[![Records](https://img.shields.io/badge/Records-330%2C386-brightgreen)](https://github.com/data-poems/strange-places-dataset)
+[![Categories](https://img.shields.io/badge/Categories-18-blue)](https://github.com/data-poems/strange-places-dataset)
 [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-HuggingFace-yellow)](https://huggingface.co/datasets/lukeslp/strange-places-mysterious-phenomena)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Dataset-20BEFF)](https://www.kaggle.com/datasets/lucassteuber/strange-places-mysterious-phenomena)
 
@@ -193,7 +181,7 @@ The database is released under the [Open Database License 1.0](https://opendatac
     "url": "https://lukesteuber.com"
   },
   "keywords": ["UFO", "bigfoot", "haunted places", "caves", "megaliths", "burial mounds", "hill forts", "ghost towns", "meteorites", "earthquakes", "volcanoes", "tornadoes", "geospatial", "mysterious phenomena"],
-  "temporalCoverage": "1950/2026",
+  "temporalCoverage": "1358/2025",
   "spatialCoverage": {
     "@type": "Place",
     "name": "Global"
